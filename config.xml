@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>freeshippingbycitycategory</name>
+    <displayName><![CDATA[Free Shipping by City, Category & Product]]></displayName>
+    <version><![CDATA[2.1.0]]></version>
+    <description><![CDATA[Configure free shipping rules based on cities, categories, and specific products with an intuitive interface.]]></description>
+    <author><![CDATA[Chriz Rodriguez]]></author>
+    <tab><![CDATA[shipping_logistics]]></tab>
+    <is_configurable>1</is_configurable>
+    <need_instance>0</need_instance>
+    <limited_countries></limited_countries>
+</module>
